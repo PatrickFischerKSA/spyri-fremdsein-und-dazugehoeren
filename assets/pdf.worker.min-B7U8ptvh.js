@@ -1,0 +1,1 @@
+export default new URL("./pdf.worker.min-B5Yc7dP4.mjs",import.meta.url).href
